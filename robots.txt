@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://estrena.kalagroup.com.mx/sitemap.xml
