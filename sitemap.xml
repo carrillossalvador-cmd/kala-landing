@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://estrena.kalagroup.com.mx/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <image:image><image:loc>https://estrena.kalagroup.com.mx/img/hero-oficina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://estrena.kalagroup.com.mx/img/educacion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://estrena.kalagroup.com.mx/img/gastro.jpg</image:loc></image:image>
+  </url>
+</urlset>
