@@ -132,6 +132,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-bet
 @media(max-width:900px){.prods,.pains{grid-template-columns:repeat(2,minmax(0,1fr))}.why,.proc{grid-template-columns:repeat(2,minmax(0,1fr))}.quote,.show,.calc{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.nav nav a:not(.cta){display:none}.prods,.pains,.steps,.why,.proc{grid-template-columns:minmax(0,1fr)}.row2{grid-template-columns:minmax(0,1fr)}.tile{margin:-36px 16px 0;padding:16px;gap:6px}.tile b{font-size:22px}.cd{gap:20px}section.blk{padding:64px 0}.float span{display:none}.float{padding:0 14px}.heroimg{aspect-ratio:4/3}}
 </style>
+<!-- Google tag (gtag.js) - Google Ads AW-18646892480 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18646892480"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18646892480');</script>
 </head>
 <body>
 <header>
@@ -417,6 +420,7 @@ function track(ev){
   const p={ref:REF,source:touch.s,campaign:touch.c,ad:touch.a};
   try{window.dataLayer&&dataLayer.push({event:ev,...p})}catch(e){}
   try{window.gtag&&gtag('event',ev,p)}catch(e){}
+  try{if(window.gtag&&!sessionStorage.getItem('kala_aw_conv')){sessionStorage.setItem('kala_aw_conv','1');gtag('event','conversion',{send_to:'AW-18646892480/A3dfCP_8gtEdEMD_w7tF',value:1.0,currency:'MXN',transaction_id:REF})}}catch(e){}
   try{window.fbq&&fbq('track',ev==='generate_lead'?'Lead':'Contact',p)}catch(e){}
   try{window.ttq&&ttq.track(ev==='generate_lead'?'SubmitForm':'Contact',p)}catch(e){}
   try{window.lintrk&&lintrk('track',{conversion_id:window.KALA_LI_CONV})}catch(e){}
@@ -424,6 +428,6 @@ function track(ev){
 document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.href.includes('wa.me'))track('whatsapp_click');else if(a.href.startsWith('mailto:'))track('email_click')});
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
 </body>
 </html>
