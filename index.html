@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KALÁ · Estrena 2027</title>
+<meta name="claude:search" content="Landing page de una marca de mobiliario para oficinas, escuelas y restaurantes, con el estilo limpio de su sitio web. Abre con un gancho sobre regresar de vacaciones a un espacio nuevo, tiene calculadora de costo por puesto, productos con precio, cuenta regresiva, formulario y botones de WhatsApp en cada sección, y agrega un folio de anuncio a cada mensaje para medir resultados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1d1d1f;--mute:#6e6e73;--gray:#f5f5f7;--line:#d2d2d7;--blue:#0071e3;--red:#b3101f;--forest:#0c1f17;--head:#1d231c;--gold:#d4b06a;--wa:#25d366;--waInk:#0b3d1e}
+:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 "SF Pro Text",-apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,Inter,"Helvetica Neue",Arial,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,7vw,76px)}
+h2{font-size:clamp(30px,4.6vw,52px)}
+h3{font-size:22px;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.c{text-align:center}
+html{scroll-padding-top:100px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{position:sticky;top:0;z-index:10}
+.nav{background:var(--head)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.nav img{height:26px;width:auto}
+.nav nav{display:flex;gap:4px;align-items:center}
+.nav nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:500;padding:10px;min-height:44px;display:inline-flex;align-items:center;opacity:.85}
+.nav nav a[aria-current=true]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.nav .cta{background:var(--wa);color:var(--waInk);opacity:1;border-radius:999px;padding:0 16px;font-weight:700;min-height:36px}
+.bar{background:var(--red);color:#fff;text-align:center;font-size:14px;font-weight:500;padding:10px 16px}
+.bar a{font-weight:700;text-decoration:none}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;border:0;background:var(--blue);color:#fff;font:600 17px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.pill.wa{background:var(--wa);color:var(--waInk);font-weight:700}
+.pill.ghost{background:transparent;color:var(--blue);padding:0 8px}
+.pill.light{background:#fff;color:var(--ink)}
+.pill svg{width:22px;height:22px;flex:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.eyebrow{color:var(--red);font-weight:600;font-size:17px;margin-bottom:10px}
+.micro{font-size:14px;color:var(--mute);margin-top:12px}
+.hero{padding:52px 0 0}
+.hero h1 b{color:var(--red)}
+.hero .sub{font-size:clamp(18px,2.2vw,22px);color:var(--mute);max-width:44ch;margin:18px auto 26px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.heroimg{margin-top:36px;background:#ead8cf;aspect-ratio:16/9;max-height:600px;width:100%;overflow:hidden}
+.heroimg img{width:100%;height:100%;object-fit:cover}
+.tile{position:relative;margin:-80px auto 0;max-width:820px;background:#fff;border-radius:22px;box-shadow:0 24px 60px -30px rgba(0,0,0,.35);padding:22px 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:center}
+.tile b{display:block;font:700 30px Inter,sans-serif;letter-spacing:-.02em;color:var(--red)}
+.tile span{font-size:14px;color:var(--mute)}
+section.blk{padding:84px 0}
+.gray{background:var(--gray)}
+.lead{color:var(--mute);font-size:19px;max-width:54ch;margin:14px auto 0}
+.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;text-align:start}
+.pain{background:var(--gray);border-radius:20px;padding:24px}
+.pain s{color:var(--mute);font-size:15px;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.pain h3{margin:10px 0 8px}
+.pain p{color:var(--mute);font-size:15px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:40px;text-align:start}
+.calc .box{background:#fff;border-radius:22px;padding:28px}
+.calc label{margin-top:0}
+.range{display:flex;align-items:center;gap:14px}
+.range input{flex:1;accent-color:var(--blue);min-height:44px;padding:0;border:0}
+.range output{font:700 34px Inter,sans-serif;min-width:64px;text-align:end}
+.chk{display:flex;gap:10px;align-items:center;margin-top:14px;font-weight:500;font-size:16px;min-height:44px}
+.chk input{width:22px;height:22px;min-height:0;accent-color:var(--blue)}
+.res{background:var(--forest);color:#fff;border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.res small{color:rgba(255,255,255,.7);font-size:14px}
+.res .big{font:700 clamp(40px,6vw,58px) Inter,sans-serif;letter-spacing:-.03em;margin:6px 0 4px}
+.res ul{margin:14px 0 18px;padding-left:18px;color:rgba(255,255,255,.85);font-size:15px}
+.res .pill{margin-top:auto}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.prod{background:var(--gray);border-radius:20px;padding:22px;display:flex;flex-direction:column;text-align:start}
+.prod .ph{height:250px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;background:#fff;border-radius:14px;padding:12px}
+.prod .ph img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
+.prod .tag{color:var(--red);font-size:13px;font-weight:600}
+.prod h3{margin:4px 0 6px}
+.prod p{color:var(--mute);font-size:15px}
+.price{margin-top:auto;padding-top:14px;font-weight:700;font-size:18px}
+.prod a{margin-top:10px;color:var(--blue);text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.fine{font-size:13px;color:var(--mute)}
+.forest{background:var(--forest);color:#fff}
+.forest .eyebrow{color:var(--gold)}
+.forest h2 span{color:var(--gold);display:block}
+.forest .lead{color:rgba(255,255,255,.75)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;text-align:start}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:22px}
+.step em{font-style:normal;color:var(--gold);font-size:13px;font-weight:700}
+.step h3{margin:8px 0 6px}
+.step p{color:rgba(255,255,255,.75);font-size:15px}
+.cd{display:flex;justify-content:center;gap:36px;margin:48px 0 8px}
+.cd b{display:block;font:700 clamp(44px,7vw,64px) Inter,sans-serif;letter-spacing:-.03em;line-height:1}
+.cd span{font-size:14px;color:rgba(255,255,255,.7)}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px;text-align:start}
+.why div{background:#fff;border-radius:20px;padding:24px}
+.why b{display:block;font:700 46px Inter,sans-serif;letter-spacing:-.03em}
+.why h3{font-size:17px;margin:4px 0 6px}
+.why p{color:var(--mute);font-size:15px}
+.show{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:18px;margin-top:40px;text-align:start}
+.show > div{border-radius:22px;overflow:hidden;position:relative;min-height:340px;background:#ddd}
+.show img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.show .cap{position:absolute;left:0;right:0;bottom:0;padding:22px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.show .cap p{opacity:.9;font-size:15px;margin-top:4px}
+.show .cap a{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.proc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:44px;text-align:start}
+.proc em{font-style:normal;font:700 15px Inter,sans-serif;color:var(--mute)}
+.proc h3{margin:8px 0 6px}
+.proc p{color:var(--mute);font-size:15px}
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.quote .pic{border-radius:22px;overflow:hidden;aspect-ratio:4/3}
+.quote .pic img{width:100%;height:100%;object-fit:cover}
+form{background:#fff;border-radius:22px;padding:28px}
+form h3{font-size:28px}
+form .s{color:var(--mute);margin:6px 0 10px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input,select{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:16px Inter,sans-serif}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+form .pill{width:100%;margin-top:20px}
+#done{display:none;margin-top:14px;padding:16px;border-radius:14px;background:var(--gray)}
+#done .pill{margin-top:10px}
+.alt{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:14px;color:var(--mute)}
+.alt a{color:var(--blue);font-weight:600;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{font-weight:600;font-size:18px;cursor:pointer;min-height:28px}
+details p{color:var(--mute);margin-top:10px}
+.final{background:var(--gray);padding:84px 0;text-align:center}
+footer{background:var(--gray);border-top:1px solid var(--line);padding:28px 0 100px;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
+.float{position:fixed;right:18px;bottom:18px;z-index:20;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+@media(max-width:900px){.prods,.pains{grid-template-columns:repeat(2,minmax(0,1fr))}.why,.proc{grid-template-columns:repeat(2,minmax(0,1fr))}.quote,.show,.calc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.nav nav a:not(.cta){display:none}.prods,.pains,.steps,.why,.proc{grid-template-columns:minmax(0,1fr)}.row2{grid-template-columns:minmax(0,1fr)}.tile{margin:-36px 16px 0;padding:16px;gap:6px}.tile b{font-size:22px}.cd{gap:20px}section.blk{padding:64px 0}.float span{display:none}.float{padding:0 14px}.heroimg{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+<header>
+<div class="nav"><div class="wrap">
+<a href="#inicio" aria-label="KALÁ inicio"><img src="img/logo.png" alt="KALÁ" width="64" height="26"></a>
+<nav id="nav">
+<a href="#oficina">Oficina</a><a href="#escuelas">Educación</a><a href="#restaurantes">Restaurantes</a>
+<a class="cta wa-link" data-msg="nav" href="https://wa.me/523346535807">WhatsApp</a>
+</nav>
+</div></div>
+<div class="bar">Pedidos confirmados antes del 31 de diciembre se instalan en enero. <a href="#cotiza">Cotiza hoy ›</a></div>
+</header>
+
+<section class="hero c" id="inicio">
+<div class="wrap">
+<p class="eyebrow" id="eyebrow">Estrena 2027 en KALÁ</p>
+<h1 id="h1">Tu equipo regresa de vacaciones<br><b>a una oficina nueva.</b></h1>
+<p class="sub" id="sub">Tú eliges en diciembre. Nosotros medimos, fabricamos en 20 días hábiles e instalamos. Un solo responsable, fecha por escrito.</p>
+<div class="btns">
+<a class="pill wa wa-link" data-msg="hero" href="https://wa.me/523346535807"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span id="heroCta">Cotizar mi oficina por WhatsApp</span></a>
+<a class="pill" href="#calcula" id="calcBtn">Calcular cuánto cuesta</a>
+</div>
+<p class="micro">Propuesta con distribución, precio y fecha, sin costo.</p>
+</div>
+<div class="heroimg"><img id="heroImg" src="img/hero-oficina.jpg" alt="Oficina abierta equipada por KALÁ"></div>
+<div class="tile">
+<div><b>20 días</b><span>hábiles de fabricación</span></div>
+<div><b>$0</b><span>de envío a todo México</span></div>
+<div><b>100%</b><span>garantía por escrito</span></div>
+</div>
+</section>
+
+<section class="blk c">
+<div class="wrap">
+<h2 id="painT">Amueblar no tendría que ser un dolor de cabeza.</h2>
+<div class="pains" id="pains"></div>
+</div>
+</section>
+
+<section class="blk gray c" id="calcula">
+<div class="wrap">
+<p class="eyebrow">Calculadora</p>
+<h2 id="calcT">¿Cuánto cuesta equipar tu oficina?</h2>
+<p class="lead" id="calcL">Mueve la barra y obtén un estimado al momento con precios de temporada.</p>
+<div class="calc">
+<div class="box">
+<label for="c_n" id="c_nL">Número de puestos</label>
+<div class="range"><input id="c_n" type="range" min="2" max="100" step="2" value="10"><output id="c_nO" for="c_n">10</output></div>
+<div id="c_opts"></div>
+</div>
+<div class="res">
+<small id="r_lbl">Estimado desde</small>
+<div class="big" id="r_tot">–</div>
+<small id="r_sub">más IVA · envío e instalación incluidos</small>
+<ul id="r_list"></ul>
+<a class="pill wa" id="r_cta" href="https://wa.me/523346535807">Recibir mi cotización exacta</a>
+</div>
+</div>
+<p class="fine" style="margin-top:16px">Estimado con precios de temporada publicados en kalagroup.com.mx, sujetos a disponibilidad. Tu propuesta final depende de medidas y acabados.</p>
+</div>
+</section>
+
+<section class="blk c">
+<div class="wrap">
+<h2 id="prodT">Lo más pedido para estrenar en 2027.</h2>
+<p class="lead">Precios de temporada en pesos, más IVA. Envío gratis a todo México.</p>
+<div class="prods" id="prods"></div>
+</div>
+</section>
+
+<section class="blk forest c">
+<div class="wrap">
+<p class="eyebrow">Estrena 2027</p>
+<h2>Pide en diciembre.<span>Estrena en enero.</span></h2>
+<p class="lead">Mientras tu equipo descansa, nosotros fabricamos. Los lugares de producción de enero se asignan por orden de confirmación.</p>
+<div class="steps">
+<div class="step"><em>DICIEMBRE</em><h3>Eliges y confirmas.</h3><p>Medimos tu espacio, diseñamos la distribución y apartas tu fecha.</p></div>
+<div class="step"><em>ENERO</em><h3>Fabricamos.</h3><p>En nuestra planta, en 20 días hábiles, con tus medidas y acabados.</p></div>
+<div class="step"><em>ENERO</em><h3>Estrenas.</h3><p>Entregamos e instalamos. Envío gratis a todo México.</p></div>
+</div>
+<div class="cd" aria-live="polite"><div><b id="cdD">–</b><span>días</span></div><div><b id="cdH">–</b><span>horas</span></div><div><b id="cdM">–</b><span>minutos</span></div></div>
+<p style="color:rgba(255,255,255,.7)">para confirmar y estrenar en enero</p>
+<div class="btns" style="margin-top:28px"><a class="pill wa wa-link" data-msg="countdown" href="https://wa.me/523346535807">Apartar mi fecha de enero</a></div>
+</div>
+</section>
+
+<section class="blk gray c">
+<div class="wrap">
+<h2>Por qué las empresas eligen KALÁ.</h2>
+<div class="why">
+<div><b>20</b><h3>días hábiles</h3><p>De la confirmación a tu mobiliario fabricado y listo para instalar.</p></div>
+<div><b>1</b><h3>solo responsable</h3><p>Levantamiento, diseño, fabricación, entrega e instalación con el mismo equipo.</p></div>
+<div><b>$0</b><h3>de envío</h3><p>Envío gratis a todo México, de Baja California a Yucatán.</p></div>
+<div><b>100%</b><h3>garantía por escrito</h3><p>En el mobiliario y en la instalación, con fichas técnicas para tu expediente.</p></div>
+</div>
+<p class="lead">Desde 2016 equipamos empresas, universidades y gobierno.</p>
+<div class="btns" style="margin-top:24px"><a class="pill wa wa-link" data-msg="why" href="https://wa.me/523346535807">Hablar con un asesor</a></div>
+</div>
+</section>
+
+<section class="blk c">
+<div class="wrap">
+<h2>Lo diseñamos. Lo fabricamos.<br>Lo instalamos.</h2>
+<div class="show">
+<div><img src="img/oficina.jpg" alt="Oficina abierta con estaciones de trabajo KALÁ" loading="lazy"><div class="cap"><h3>Espacios reales.</h3><p>Oficinas, aulas, restaurantes y terrazas que ya equipamos.</p></div></div>
+<div><img src="img/terraza.jpg" alt="Terraza con mobiliario de exterior KALÁ" loading="lazy"><div class="cap"><h3>Pruébalo antes de decidir.</h3><p>Showroom en Puerto Chamela 600A, colonia Miramar, Zapopan.</p><a class="wa-link" data-msg="visit" href="https://wa.me/523346535807">Agendar visita al showroom ›</a></div></div>
+</div>
+<div class="proc">
+<div><em>01</em><h3>Levantamiento</h3><p>Medimos tu espacio y entendemos cómo trabaja tu equipo.</p></div>
+<div><em>02</em><h3>Diseño y propuesta</h3><p>Distribución, modelos y precio en una sola propuesta.</p></div>
+<div><em>03</em><h3>Fabricación</h3><p>En planta propia, con fecha de entrega comprometida.</p></div>
+<div><em>04</em><h3>Instalación</h3><p>Entregamos e instalamos. Tú solo llegas a trabajar.</p></div>
+</div>
+</div>
+</section>
+
+<section class="blk gray" id="cotiza">
+<div class="wrap quote">
+<div>
+<p class="eyebrow">Cotiza sin costo</p>
+<h2>Recibe tu propuesta con distribución, precio y fecha.</h2>
+<p class="lead" style="margin-left:0">Déjanos cuatro datos y un asesor te escribe por WhatsApp. Si prefieres, mándanos correo.</p>
+<div class="pic" style="margin-top:28px"><img id="formImg" src="img/hero-ac30.jpg" alt="Silla ejecutiva AC-30 GV de KALÁ" loading="lazy"></div>
+</div>
+<form id="f" novalidate>
+<h3>Quiero mi propuesta</h3>
+<p class="s">Respuesta por WhatsApp en horario laboral.</p>
+<label for="f_nombre">Nombre</label>
+<input id="f_nombre" autocomplete="name" required>
+<label for="f_empresa">Empresa o institución</label>
+<input id="f_empresa" autocomplete="organization">
+<div class="row2">
+<div><label for="f_ciudad">Ciudad</label><input id="f_ciudad" autocomplete="address-level2"></div>
+<div><label for="f_cuando">¿Para cuándo?</label><select id="f_cuando"><option>Enero 2027</option><option>Febrero o marzo</option><option>Solo estoy cotizando</option></select></div>
+</div>
+<div class="row2">
+<div><label for="f_tipo">Tipo de espacio</label><select id="f_tipo"><option>Oficina</option><option>Escuela o universidad</option><option>Restaurante u hotel</option><option>Terraza o exterior</option><option>Otro</option></select></div>
+<div><label for="f_puestos">Puestos o lugares</label><select id="f_puestos"><option>1 a 10</option><option>11 a 30</option><option>31 a 100</option><option>Más de 100</option></select></div>
+</div>
+<button class="pill wa" type="submit">Enviar por WhatsApp</button>
+<div id="done" role="status"><strong>¡Listo! Toca el botón para enviarlo.</strong><p class="fine" style="margin-top:4px">Se abre WhatsApp con tus datos ya escritos.</p><a class="pill wa" id="waSend" href="https://wa.me/523346535807" style="width:100%">Abrir WhatsApp</a></div>
+<div class="alt">Prefieres correo: <a id="mailLink" href="mailto:scarrillo@kalagroup.com.mx">scarrillo@kalagroup.com.mx</a></div>
+</form>
+</div>
+</section>
+
+<section class="blk">
+<div class="wrap" style="max-width:820px">
+<h2 class="c">Preguntas frecuentes.</h2>
+<details><summary>¿Cuándo recibo mi mobiliario?</summary><p>Los pedidos confirmados en diciembre se fabrican en 20 días hábiles y se entregan e instalan a partir de enero de 2027. La fecha exacta queda por escrito en tu propuesta.</p></details>
+<details><summary>¿La propuesta tiene costo?</summary><p>No. Medimos, diseñamos la distribución y te enviamos modelos, precio y fecha sin costo ni compromiso.</p></details>
+<details><summary>¿Puedo ver el mobiliario antes?</summary><p>Sí. Visita el showroom de Zapopan en Puerto Chamela 600A, colonia Miramar, para probar sillas, estaciones y mesas.</p></details>
+<details><summary>¿Atienden fuera de Jalisco?</summary><p>Sí. Enviamos gratis a todo México e instalamos con nuestro equipo.</p></details>
+<details><summary>¿Facturan y atienden licitaciones?</summary><p>Sí. Facturamos y preparamos fichas técnicas y documentación para empresas, universidades y gobierno.</p></details>
+<div class="btns" style="margin-top:28px"><a class="pill wa wa-link" data-msg="faq" href="https://wa.me/523346535807">Tengo otra pregunta</a></div>
+</div>
+</section>
+
+<section class="final">
+<div class="wrap">
+<h2 id="finalT">Arranca 2027 en un espacio nuevo.</h2>
+<p class="lead">Confirma en diciembre y te instalamos en enero.</p>
+<div class="btns" style="margin-top:26px"><a class="pill wa wa-link" data-msg="final" href="https://wa.me/523346535807">Cotizar por WhatsApp</a><a class="pill ghost" href="#cotiza">Llenar formulario ›</a></div>
+</div>
+</section>
+
+<footer><div class="wrap">
+<div><strong style="color:var(--ink)">KALÁ Group</strong><br>Puerto Chamela 600A, Col. Miramar, Zapopan, Jalisco, C.P. 45060</div>
+<div>WhatsApp 33 4653 5807<br>scarrillo@kalagroup.com.mx</div>
+<div style="max-width:440px">Precios de temporada en mobiliario seleccionado, en pesos más IVA, sujetos a disponibilidad. Pedidos confirmados en diciembre se entregan a partir de enero de 2027. <span id="refFoot"></span></div>
+</div></footer>
+
+<a class="pill wa float wa-link" data-msg="float" href="https://wa.me/523346535807" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
+
+<script>
+{
+const WA='523346535807', MAIL='scarrillo@kalagroup.com.mx', IMG='img/';
+const $=i=>document.getElementById(i);
+const fmt=n=>'$'+Math.round(n).toLocaleString('es-MX');
+
+/* ---------- Folio de rastreo ----------
+   Formato: KL-<FUENTE>-<CAMPAÑA>-<ANUNCIO>-<VISITA>
+   FUENTE: GA Google, ME Meta, TT TikTok, LI LinkedIn, OR orgánico/directo
+   CAMPAÑA: utm_campaign en mayúsculas (máx. 10)
+   ANUNCIO: utm_content (id del anuncio; últimos 6 caracteres)
+   VISITA: 3 caracteres al azar para distinguir personas
+   Se guarda la primera visita 30 días (si el navegador lo permite). */
+const q=new URLSearchParams(location.search);
+const SRC={google:'GA',adwords:'GA',meta:'ME',facebook:'ME',fb:'ME',instagram:'ME',ig:'ME',tiktok:'TT',linkedin:'LI',li:'LI',email:'EM',whatsapp:'WA'};
+const clean=s=>(s||'').toUpperCase().normalize('NFD').replace(/[^A-Z0-9]/g,'');
+function readTouch(){
+  let src=(q.get('utm_source')||'').toLowerCase();
+  if(!src){if(q.get('gclid')||q.get('gbraid')||q.get('wbraid'))src='google';else if(q.get('fbclid'))src='meta';else if(q.get('ttclid'))src='tiktok';else if(q.get('li_fat_id'))src='linkedin';}
+  if(!src)return null;
+  return {s:SRC[src]||clean(src).slice(0,2)||'OR',c:clean(q.get('utm_campaign')).slice(0,10)||'SC',a:clean(q.get('utm_content')||q.get('ad_id')).slice(-6)||'SA',k:(q.get('utm_term')||'').slice(0,40),t:Date.now()};
+}
+let touch=readTouch(), vid=Math.random().toString(36).slice(2,5).toUpperCase();
+try{
+  const saved=JSON.parse(localStorage.getItem('kala_touch')||'null');
+  if(saved&&Date.now()-saved.t<30*864e5){vid=saved.v||vid;if(!touch)touch=saved;}
+  if(touch)localStorage.setItem('kala_touch',JSON.stringify({...touch,v:vid}));
+}catch(e){}
+if(!touch)touch={s:'OR',c:'WEB',a:'LANDING',k:''};
+const REF=`KL-${touch.s}-${touch.c}-${touch.a}-${vid}`;
+$('refFoot').textContent='Folio '+REF+'.';
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t+'\n\nFolio: '+REF)}`;
+const mail=(sub,body)=>`mailto:${MAIL}?subject=${encodeURIComponent(sub+' ['+REF+']')}&body=${encodeURIComponent(body+'\n\nFolio: '+REF)}`;
+
+/* ---------- Variantes ---------- */
+const P={
+oficina:{eb:'Estrena 2027 · Oficina',h:'Tu equipo regresa de vacaciones<br><b>a una oficina nueva.</b>',s:'Tú eliges en diciembre. Nosotros medimos, fabricamos en 20 días hábiles e instalamos. Un solo responsable, fecha por escrito.',cta:'Cotizar mi oficina por WhatsApp',img:'hero-oficina.jpg',alt:'Oficina abierta equipada por KALÁ',tipo:'Oficina',space:'oficina',
+painT:'Amueblar una oficina no tendría que ser un dolor de cabeza.',
+pains:[['Cinco proveedores, cinco fechas.','Un solo responsable.','Levantamiento, diseño, fabricación e instalación con el mismo equipo y una sola fecha.'],['Sillas que duelen a las 3 de la tarde.','2,000 horas al año sentado.','Malla, cabecera y ajustes para jornadas completas. Que valga la pena.'],['"La próxima semana" que nunca llega.','Fecha comprometida por escrito.','Fabricamos en planta propia en 20 días hábiles e instalamos sin que pares operaciones.']],
+calc:{t:'¿Cuánto cuesta equipar tu oficina?',l:'Mueve la barra y obtén un estimado al momento con precios de temporada.',unit:'puestos',per:[['Silla AC-30 GV',2761,1],['Estación Zadar (medio módulo de 2)',9699,.5]],opts:[['c_juntas','Agregar mesa de juntas Link',18374],['c_dir','Agregar escritorio ejecutivo Zadar y silla AC-10',6799+5788]]},
+t:'Lo más pedido para estrenar oficina en 2027.',
+items:[['ac30.jpg','Silla AC-30 GV','Respaldo de malla con cabecera.',2761,0],['zadar.jpg','Estación Zadar','Para 2 o 4 personas. Acabado roble.',9699,1],['zoom.jpg','Estación Zoom','Cuatro puestos con mamparas y puertos para cables.',19900,0],['link.jpg','Mesa de juntas Link','De 6 a 14 lugares, según la medida.',18374,1],['hamilton.jpg','Escritorio Hamilton','Tres medidas, de 120 a 180 cm.',4313,1],['ac10.jpg','Silla directiva AC-10','Disponible en varios colores.',5788,0]],final:'Arranca 2027 en una oficina nueva.'},
+escuelas:{eb:'Estrena 2027 · Educación',h:'Que el regreso a clases<br><b>empiece en aulas nuevas.</b>',s:'Sillas con paleta, apilables y de uso rudo, fabricadas en 20 días hábiles e instaladas en enero. Atendemos licitaciones.',cta:'Cotizar mi escuela por WhatsApp',img:'educacion.jpg',alt:'Aula equipada con sillas con paleta',tipo:'Escuela o universidad',space:'escuela',
+painT:'Equipar aulas sin perder el inicio de semestre.',
+pains:[['Mobiliario que no llega antes de clases.','Instalado en enero.','Confirmas en diciembre y tus aulas están listas para el regreso.'],['Sillas que se rompen al segundo semestre.','Uso rudo, garantía por escrito.','Mobiliario hecho para el uso diario de alumnos, con fichas técnicas.'],['Papeleo eterno para la licitación.','Documentación lista.','Preparamos fichas técnicas y expediente para instituciones y gobierno.']],
+calc:{t:'¿Cuánto mobiliario necesitan tus aulas?',l:'Dinos cuántos lugares y te mandamos la cotización exacta por WhatsApp.',unit:'lugares',per:null,opts:[['c_mesa','Incluir mesas para maestro',0],['c_lic','Es para una licitación',0]]},
+t:'Mobiliario escolar que aguanta el uso diario.',
+items:[['kyos.jpg','Silla Kyos','Para aulas y salas de usos múltiples.',0],['blow.jpg','Silla Blow','Con paleta giratoria, ligera y resistente.',0],['quick.jpg','Mesa Quick','Mesa práctica para aulas y laboratorios.',0]],final:'Que enero empiece en aulas nuevas.'},
+restaurantes:{eb:'Estrena 2027 · Restaurantes y terrazas',h:'Clientes que se quedan<br><b>más tiempo en tu mesa.</b>',s:'Mesas, sillas y bancos para salón y terraza, fabricados a la medida de tu concepto e instalados en enero.',cta:'Cotizar mi restaurante por WhatsApp',img:'gastro.jpg',alt:'Restaurante con mobiliario KALÁ',tipo:'Restaurante u hotel',space:'restaurante',
+painT:'Renovar tu salón sin cerrar el negocio.',
+pains:[['Sillas que se ven cansadas en fotos.','Mobiliario que se presume.','Diseño que se ve bien en Instagram y aguanta el servicio diario.'],['Terrazas que el sol destruye.','Aluminio, madera y cuerda.','Materiales de exterior pensados para sol, lluvia y uso intensivo.'],['Días cerrado por la instalación.','Instalamos rápido.','Entregamos e instalamos con nuestro equipo en una sola visita programada.']],
+calc:{t:'¿Cuántos lugares quieres renovar?',l:'Dinos cuántos comensales y te mandamos la cotización exacta por WhatsApp.',unit:'lugares',per:null,opts:[['c_terr','Incluye terraza o exterior',0],['c_barra','Incluye barra o bancos altos',0]]},
+t:'Mesas, sillas y bancos para restaurantes y terrazas.',
+items:[['palermo.jpg','Silla Palermo','Para salón y terraza.',0],['bolton.jpg','Silla Boltón','Estilo industrial para uso intensivo.',0],['bari.jpg','Banco Bari','Para barra y servicio rápido.',0],['regina.jpg','Silla Regina','Exterior, resistente al sol y al uso.',0]],final:'Estrena salón en enero.'}
+};
+let V=P.oficina;
+const MSG={nav:'quiero información',hero:'quiero cotizar',countdown:'quiero apartar mi fecha de instalación en enero',why:'quiero hablar con un asesor',visit:'quiero agendar una visita al showroom de Zapopan',faq:'tengo una pregunta',final:'quiero cotizar',float:'quiero información'};
+function links(){
+  document.querySelectorAll('.wa-link').forEach(a=>a.href=wa(`Hola KALÁ, ${MSG[a.dataset.msg]||'quiero información'} para mi ${V.space}.`));
+  $('mailLink').href=mail(`Cotización ${V.tipo} KALÁ`,`Hola KALÁ, quiero una propuesta para mi ${V.space}.\nNombre:\nEmpresa:\nCiudad:\nPuestos o lugares:`);
+}
+function calc(){
+  const c=V.calc,n=+$('c_n').value;
+  $('c_nO').textContent=n;
+  const lines=[];let tot=0;
+  if(c.per){c.per.forEach(([name,p,k])=>{const qty=n*k;tot+=p*qty;lines.push(`${Math.ceil(qty)} × ${name}`)})}
+  c.opts.forEach(([id,label,p])=>{const el=$(id);if(el&&el.checked){tot+=p;lines.push(label.replace(/^(Agregar|Incluir|Incluye|Es para) /,''))}});
+  $('r_lbl').textContent=c.per?'Estimado desde':'Tu solicitud';
+  $('r_tot').textContent=c.per?fmt(tot):`${n} ${c.unit}`;
+  $('r_sub').textContent=c.per?'más IVA · envío gratis a todo México':'te respondemos con precio y fecha';
+  $('r_list').innerHTML=lines.map(l=>`<li>${l}</li>`).join('');
+  $('r_cta').href=wa(`Hola KALÁ, quiero la cotización exacta de mi ${V.space}.\n${n} ${c.unit}`+(lines.length?`\n- ${lines.join('\n- ')}`:'')+(c.per?`\nEstimado de la calculadora: ${fmt(tot)} + IVA`:''));
+}
+function show(){
+  const k=(location.hash||'').slice(1)||q.get('v')||'';
+  const key=P[k]?k:'oficina';V=P[key];
+  $('eyebrow').textContent=V.eb;$('h1').innerHTML=V.h;$('sub').textContent=V.s;$('heroCta').textContent=V.cta;
+  $('heroImg').src=IMG+V.img;$('heroImg').alt=V.alt;
+  $('painT').textContent=V.painT;
+  $('pains').innerHTML=V.pains.map(p=>`<div class="pain"><s>${p[0]}</s><h3>${p[1]}</h3><p>${p[2]}</p></div>`).join('');
+  $('calcT').textContent=V.calc.t;$('calcL').textContent=V.calc.l;$('c_nL').textContent='Número de '+V.calc.unit;
+  $('calcBtn').textContent=V.calc.per?'Calcular cuánto cuesta':'Calcular mi proyecto';
+  $('c_opts').innerHTML=V.calc.opts.map(([id,l])=>`<label class="chk"><input type="checkbox" id="${id}">${l}</label>`).join('');
+  $('prodT').textContent=V.t;$('finalT').textContent=V.final;
+  $('prods').innerHTML=V.items.map(([img,n,d,p,desde])=>`<div class="prod"><div class="ph"><img src="${IMG+img}" alt="${n}" loading="lazy"></div><span class="tag">Estrena 2027</span><h3>${n}</h3><p>${d}</p><div class="price">${p?`${desde?'Desde ':''}${fmt(p)} + IVA`:'Precio por proyecto'}</div><a href="${wa(`Hola KALÁ, quiero cotizar: ${n}.`)}">Cotizar por WhatsApp ›</a></div>`).join('');
+  [...$('f_tipo').options].forEach(o=>o.selected=o.text===V.tipo);
+  document.querySelectorAll('#nav a:not(.cta)').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+key));
+  links();calc();
+  if(P[(location.hash||'').slice(1)])scrollTo({top:0});
+}
+$('c_n').addEventListener('input',calc);
+$('c_opts').addEventListener('change',calc);
+addEventListener('hashchange',show);show();
+
+const end=new Date(2026,11,31,23,59,59);
+function tick(){const ms=Math.max(0,end-new Date());$('cdD').textContent=Math.floor(ms/864e5);$('cdH').textContent=Math.floor(ms/36e5)%24;$('cdM').textContent=Math.floor(ms/6e4)%60}
+tick();setInterval(tick,30000);
+
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=$('f_nombre').value.trim();
+  if(!n){$('f_nombre').focus();return}
+  const txt=`Hola KALÁ, quiero mi propuesta.\nNombre: ${n}\nEmpresa: ${$('f_empresa').value.trim()||'-'}\nCiudad: ${$('f_ciudad').value.trim()||'-'}\nPara cuándo: ${$('f_cuando').value}\nEspacio: ${$('f_tipo').value}\nPuestos: ${$('f_puestos').value}`;
+  $('waSend').href=wa(txt);$('done').style.display='block';$('waSend').focus();
+  $('mailLink').href=mail(`Cotización ${$('f_tipo').value} KALÁ`,txt);
+  track('generate_lead');
+});
+function track(ev){
+  const p={ref:REF,source:touch.s,campaign:touch.c,ad:touch.a};
+  try{window.dataLayer&&dataLayer.push({event:ev,...p})}catch(e){}
+  try{window.gtag&&gtag('event',ev,p)}catch(e){}
+  try{window.fbq&&fbq('track',ev==='generate_lead'?'Lead':'Contact',p)}catch(e){}
+  try{window.ttq&&ttq.track(ev==='generate_lead'?'SubmitForm':'Contact',p)}catch(e){}
+  try{window.lintrk&&lintrk('track',{conversion_id:window.KALA_LI_CONV})}catch(e){}
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.href.includes('wa.me'))track('whatsapp_click');else if(a.href.startsWith('mailto:'))track('email_click')});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
