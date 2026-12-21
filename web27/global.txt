@@ -1,0 +1,118 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"><style id="kala-2027">/* KALA 2027: imagen de catalogos. Blanco, gris carbon, Poppins y neon solo en detalles */
+#kx-q{box-sizing:border-box!important;width:100%!important;max-width:100%}
+/* encabezado */
+#header,#header .header-announcement-bar-wrapper,#header .header-menu,#header .header-menu-bg,#header .header-background,#header .header-background-solid{background:#fff!important}
+#header .header-announcement-bar-wrapper{border-bottom:1px solid #e9e6e2}
+#header .header-title-logo img,#header .header-mobile-logo img{filter:brightness(0)!important}
+#header .header-nav-item a,#header .header-menu a:not(.btn),#header .header-menu-nav-item a{font-family:Poppins,Arial,sans-serif!important;color:#2b2b2b!important;font-weight:500!important}
+#header .burger-inner div{background:#2b2b2b!important}
+#header .header-actions .btn,#header .header-menu .btn{background:#2b2b2b!important;color:#fff!important;border-radius:99px!important;font-family:Poppins,Arial,sans-serif!important;font-weight:500!important}
+#header .header-actions .btn:hover,#header .header-menu .btn:hover{background:#000!important;color:#c8ff00!important}
+/* letra y titulos */
+.ka2,.ka2 *,.kx,.kx *,.ks,.ks *,.ks-dialog,.ks-dialog *,.ks-contact-tools *,.ks-panel *,.ks-float,#kala-global-footer,#kala-global-footer *{font-family:Poppins,Arial,sans-serif!important}
+.ka2{--ink:#2b2b2b!important;--muted:#66635f!important;--blue:#2b2b2b!important;--link:#2b2b2b!important;--soft:#fff!important;--line:#dedbd7!important}
+.ka2 .h1,.ka2 .h2,#ka2-contact .ks-brief .h1{font-weight:500!important;letter-spacing:-.05em!important;text-transform:lowercase!important;color:#2b2b2b!important}
+.ka2 .h1,#ka2-contact .ks-brief .h1{font-size:clamp(38px,5.2vw,76px)!important;line-height:1.05!important}
+.ka2 .h2{font-size:clamp(32px,4.2vw,56px)!important;line-height:1.06!important}
+.ka2 .h1 span,.ka2 .h2 span,#ka2-contact .ks-brief .h1 span{color:#85817c}
+.ka2 .k-u{white-space:nowrap;color:inherit!important}
+.ka2 .k-n{text-transform:none!important;color:inherit!important}
+.ka2 .k-q{display:inline-block;width:.17em;height:.17em;border-radius:50%;background:var(--q,#c8ff00);margin-left:.07em}
+.ka2 h3{font-weight:500!important;letter-spacing:-.03em!important;color:#2b2b2b!important;font-size:20px;line-height:1.25}
+.ka2 .ey{font-size:15px!important;font-weight:500!important}
+.ka2 .sub{font-size:clamp(16px,1.35vw,19px)!important;line-height:1.55!important;color:#66635f}
+/* fondos blancos, sin cajas */
+.ka2 .sec.soft,.ka2 .soft,:is(#ka2-about,#ka2-portfolio,#ka2-catalog,#ka2-contact) .sec.soft,#ka2-contact .hero.ks-brief,.ka2 .bfb{background:#fff!important}
+.ka2 .card:not(.img){background:#fff!important;border-radius:0!important;border-top:1.5px solid #2b2b2b;padding:20px 0 0!important}
+.ka2 a.card:hover{transform:none;box-shadow:none}
+.ka2 .card.img{background:#fff!important;border-radius:0!important;overflow:visible!important}
+.ka2 .card.img img,.ka2 .split img,.ka2 .rail img,.ka2 .hero .pic img{border-radius:36px!important}
+.ka2 .card.img .b{padding:18px 0 8px!important}
+.ka2 .tl div{border-top-width:1.5px}
+.ka2 .stats{border-top:1.5px solid #2b2b2b!important;border-bottom:0!important}
+.ka2 .stats div+div{border-left:0!important}
+.ka2 .stats b,.ka2 .tl b{font-weight:500!important;letter-spacing:-.05em!important}
+/* botones */
+.ka2 .pb,:is(#ka2-about,#ka2-portfolio,#ka2-catalog,#ka2-contact) .pb,#ka2-contact .ks-contact-tools .pb{background:#2b2b2b!important;color:#fff!important;border-radius:99px!important;font-weight:500;font-size:15px!important;padding:14px 24px!important}
+.ka2 .pb:hover,#ka2-contact .ks-contact-tools .pb:hover{background:#000!important;color:#c8ff00!important}
+.ka2 .lk:not(.w){color:#2b2b2b!important;font-size:15px!important;font-weight:500}
+.ka2 .tabs button{border:1.5px solid #bcb8b3!important;color:#2b2b2b!important}
+.ka2 .tabs button[aria-selected=true]{background:#2b2b2b!important;border-color:#2b2b2b!important;color:#fff!important}
+.ka2 .tabs button[aria-selected=true]:before,.ks .ks-choice[aria-pressed="true"]:before,.ks-contact-tools .ks-choice[aria-pressed="true"]:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#c8ff00;margin-right:8px;vertical-align:1px}
+/* fotos con controles */
+.ks{--night:#fff}
+.ks-stage .ks-canvas,.ks-project{border-radius:36px!important}
+.ks-stage .ks-content h2{font-weight:500!important;letter-spacing:-.05em!important;font-size:clamp(38px,4.6vw,76px)!important;text-transform:lowercase}
+.ks-material{background:#fff!important;color:#2b2b2b!important;border-radius:0!important;gap:0;align-items:center}
+.ks-material .ks-text,.ks-material .ks-text h2,.ks-material .ks-kicker{color:#2b2b2b!important}
+.ks-material .ks-text h2{font-weight:500!important;text-transform:lowercase}
+.ks-material .ks-desc{color:#66635f!important}
+.ks-material .ks-art{border-radius:36px}
+.ks-material .ks-choice{border:1.5px solid #bcb8b3!important;color:#2b2b2b!important}
+.ks-material .ks-choice[aria-pressed="true"]{background:#2b2b2b!important;border-color:#2b2b2b!important;color:#fff!important}
+.ks-stage .ks-kicker,.ks-material .ks-kicker{font-weight:500!important;letter-spacing:0!important;text-transform:none!important;font-size:14px!important}
+#ka2-contact .ks-contact-art{border-radius:36px;background:#fff;margin:24px 24px 0 0}
+.ks-contact-tools .ks-pills{background:#fff!important;border:0!important;padding:0!important;gap:8px!important}
+.ks-contact-tools .ks-choice{border:1.5px solid #bcb8b3!important}
+.ks-contact-tools .ks-choice[aria-pressed="true"]{background:#2b2b2b!important;border-color:#2b2b2b!important}
+/* catalogo con precios */
+.kx{--ink:#2b2b2b;--ink2:#66635f;--blue:#2b2b2b;--link:#2b2b2b}
+.kx .kx-h1,.kx .kx-h2{font-weight:500!important;letter-spacing:-.05em!important}
+.kx .kx-name,#kala-app .kx-name{font-weight:500!important;letter-spacing:-.03em!important}
+#kala-app .kx-card-img{background:#fff!important;border-radius:0}
+#kala-app .season-banner.ks-catalog-banner{background:#fff!important;color:#2b2b2b!important;border-radius:0!important;padding-left:0!important}
+#kala-app .ks-catalog-banner *{color:#2b2b2b}
+#kala-app .ks-banner-art{border-radius:36px}
+#kala-app .ks-banner-art:after{display:none}
+#kala-app .ks-catalog-banner .ks-film-button{background:#fff!important;border:1.5px solid #2b2b2b!important;color:#2b2b2b!important}
+.kx .kx-pill.ok{background:#f1efec!important;color:#2b2b2b!important}
+#kala-app .kx-btn,#kala-app .kx-card-actions .kx-btn{background:#2b2b2b;font-weight:500}
+#kala-app .kx-btn.ghost{background:#fff;color:#2b2b2b}
+#kala-app .kx-tab[aria-current=page],#kala-app .kx-chip[aria-pressed=true]{background:#2b2b2b;color:#fff}
+#kala-app .kx-chip[aria-pressed=true]:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#c8ff00;margin-right:8px}
+/* pie */
+#kala-global-footer{background:#fff!important;color:#66635f!important;border-top:1px solid #dedbd7}
+#kala-global-footer a,#kala-global-footer h2{color:#2b2b2b!important;font-weight:500!important}
+#kala-global-footer p,#kala-global-footer address,#kala-global-footer .kf-bottom{color:#66635f!important}
+#kala-global-footer .kf-bottom{border-color:#dedbd7!important}
+#kala-global-footer .kf-brand span{color:#66635f!important}
+#kala-global-footer .kf-visit{text-decoration:underline!important;text-decoration-color:#c8ff00!important;text-decoration-thickness:3px!important;text-underline-offset:5px}
+#kala-global-footer a:focus-visible{outline-color:#2b2b2b!important}
+/* portada de Proyectos */
+#ka2-portfolio .hero:has(>.ks-project){background:#fff!important}
+#ka2-portfolio .hero:has(>.ks-project) :is(.ey,.sub){color:#66635f!important}
+#ka2-portfolio .hero:has(>.ks-project) .h1{font-size:clamp(38px,4.4vw,68px)!important}
+#ka2-portfolio .hero:has(>.ks-project) .h1 span:not(.k-n,.k-u){color:#85817c!important}
+#ka2-portfolio .hero:has(>.ks-project)>.ks-project{width:calc(100% - 24px)!important;margin-top:24px!important}
+#ka2-portfolio .hero:has(>.ks-project) .pb{background:#2b2b2b!important;color:#fff!important}
+#ka2-portfolio .hero:has(>.ks-project) .pb:hover{background:#000!important;color:#c8ff00!important}
+.ks-material{width:calc(100% - 44px);max-width:1156px!important}.ks-material .ks-text{padding-left:0!important}
+#kala-app .ks-catalog-banner :is(.kx-h1,.season-eyebrow){color:#2b2b2b!important}
+#kala-app .ks-catalog-banner .kx-sub{color:#66635f!important}
+#kala-app .ks-catalog-banner .season-eyebrow{letter-spacing:0!important;text-transform:none!important;font-size:14px!important;font-weight:500!important}
+/* pagina /about */
+#kala-page{--k-black:#fff!important;--k-panel:#fff!important;--k-card:#fff!important;--k-white:#2b2b2b!important;--k-muted:#66635f!important;--k-soft:#66635f!important;--k-line:#dedbd7!important;--k-lime:#2b2b2b!important;--k-display:Poppins,Arial,sans-serif!important;--k-sans:Poppins,Arial,sans-serif!important}
+section.page-section:has(#kala-page) .section-background{background:#fff!important}
+#kala-page :is(.k-hero,.k-mark-card,.k-statement,.k-history,.k-history__statement,.k-mvv,.k-brands,.k-service,.k-cta){background:#fff!important}
+#kala-page :is(.k-hero::before,.k-mark-card::before,.k-history__statement::before,.k-divider){display:none!important}
+#kala-page :is(.k-mark-card,.k-statement,.k-history__statement,.k-service,.k-brand,.k-meaning-card){border-radius:28px;border-color:#dedbd7!important}
+#kala-page :is(h1,h2,h3,.k-title,.k-title-md,.k-hero__tag,.k-hand,.k-label,.k-hero__logo,.k-brand-logo,.k-brand-name,.k-mark-card strong,.k-hero__eyebrow){font-weight:500!important;letter-spacing:-.045em!important;text-transform:none!important;line-height:1.1!important}
+#kala-page :is(.k-title,.k-title-md){font-size:clamp(34px,4.6vw,60px)!important}
+#kala-page :is(.k-hero__tag,.k-statement h2,.k-history__statement h3,.k-mvv__card h2){font-size:clamp(28px,3.4vw,44px)!important}
+#kala-page :is(.k-hero__logo,.k-mark-card strong){font-size:clamp(56px,7vw,96px)!important}
+#kala-page :is(.k-pillar,.k-meaning-card,.k-history__item,.k-value,.k-service,.k-process__item) h3{font-size:19px!important}
+#kala-page :is(.k-label,.k-hero__eyebrow){font-size:15px!important;letter-spacing:0!important}
+#kala-page :is(.k-mark-card,.k-history__statement)::before,#kala-page :is(.k-mark-card,.k-history__statement)::after{display:none!important}
+#kala-page .k-mark-card{box-shadow:none!important}
+#kala-page .k-hand{transform:none!important;font-size:24px!important}
+#kala-page :is(.k-hero__logo::after,.k-mark-card strong::after,.k-statement h2::after){color:#c8ff00!important}
+#kala-page .k-btn{border-radius:99px!important;text-transform:none!important;letter-spacing:0!important;font-weight:500!important;font-size:15px!important}
+#kala-page .k-btn-primary{color:#fff!important}
+#kala-page .k-btn-secondary{border:1.5px solid #2b2b2b!important}
+@media(max-width:760px){
+.ka2 .stats{display:grid!important;grid-template-columns:1fr 1fr!important}
+.ka2 .card.img img,.ka2 .split img,.ka2 .rail img,.ka2 .hero .pic img,.ks-stage .ks-canvas,.ks-project,.ks-material .ks-art,#ka2-contact .ks-contact-art,#kala-app .ks-banner-art{border-radius:26px!important}
+#ka2-contact .ks-contact-art{margin:0 16px}
+#kala-app .season-banner.ks-catalog-banner{padding:20px 0 0!important}
+#kala-app .ks-banner-art{margin:0!important}
+}</style><script id="kala-titulos">(function(){var C=['#c8ff00','#ff6a00','#21d8ff','#ff3dbb','#8f45ff'],i=0;function run(){document.querySelectorAll('.ka2 .h1,.ka2 .h2').forEach(function(h){if(h.dataset.k27||h.closest('.tile'))return;h.dataset.k27=1;var w=document.createTreeWalker(h,NodeFilter.SHOW_TEXT),n,a=[];while(n=w.nextNode())if(n.nodeValue.trim())a.push(n);if(!a.length)return;var u=a[a.length-1],t=u.nodeValue.replace(/\s+$/,'');if(/[^.]\.$/.test(t)){var m=t.slice(0,-1),z=Math.max(m.lastIndexOf(' '),m.lastIndexOf('\n'))+1,g=document.createElement('span'),q=document.createElement('i');q.className='k-q';q.style.setProperty('--q',C[i++%5]);g.className='k-u';u.nodeValue=m.slice(0,z);u.parentNode.insertBefore(g,u.nextSibling);a[a.length-1]=document.createTextNode(m.slice(z));g.append(a[a.length-1],q)}a.forEach(function(x){var k=x.nodeValue.indexOf('KALÁ');if(k<0)return;var r=x.splitText(k);r.splitText(4);var s=document.createElement('span');s.className='k-n';r.parentNode.replaceChild(s,r);s.appendChild(r)})})}if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',run);else run();addEventListener('load',run)})();</script>
