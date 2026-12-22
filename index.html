@@ -350,9 +350,10 @@ function readTouch(){
   let src=(q.get('utm_source')||'').toLowerCase();
   if(!src){if(q.get('gclid')||q.get('gbraid')||q.get('wbraid'))src='google';else if(q.get('fbclid'))src='meta';else if(q.get('ttclid'))src='tiktok';else if(q.get('li_fat_id'))src='linkedin';}
   if(!src)return null;
-  return {s:SRC[src]||clean(src).slice(0,2)||'OR',c:clean(q.get('utm_campaign')).slice(0,10)||'SC',a:clean(q.get('utm_content')||q.get('ad_id')).slice(-6)||'SA',k:(q.get('utm_term')||'').slice(0,40),t:Date.now()};
+  const ck=k=>(q.get(k)||'').replace(/[^A-Za-z0-9_\-]/g,'').slice(0,200);
+  return {s:SRC[src]||clean(src).slice(0,2)||'OR',c:clean(q.get('utm_campaign')).slice(0,10)||'SC',a:clean(q.get('utm_content')||q.get('ad_id')).slice(-6)||'SA',k:(q.get('utm_term')||'').slice(0,40),g:ck('gclid'),gb:ck('gbraid'),wb:ck('wbraid'),t:Date.now()};
 }
-let touch=readTouch(), vid=Math.random().toString(36).slice(2,5).toUpperCase();
+let touch=readTouch(), vid=(Math.random().toString(36).slice(2,8)+'000000').slice(0,6).toUpperCase();
 try{
   const saved=JSON.parse(localStorage.getItem('kala_touch')||'null');
   if(saved&&Date.now()-saved.t<30*864e5){vid=saved.v||vid;if(!touch)touch=saved;}
@@ -361,6 +362,15 @@ try{
 if(!touch)touch={s:'OR',c:'WEB',a:'LANDING',k:''};
 const REF=`KL-${touch.s}-${touch.c}-${touch.a}-${vid}`;
 $('refFoot').textContent='Folio '+REF+'.';
+/* Envía folio + clic de Google (sin datos personales) a la hoja de importación de Google Ads, una vez por folio. */
+window.KALA_GCLID_URL=window.KALA_GCLID_URL||null;
+function sendClick(){try{
+  if(!window.KALA_GCLID_URL||!(touch.g||touch.gb||touch.wb))return;
+  const key='kala_gc_'+REF;if(localStorage.getItem(key))return;
+  const body=JSON.stringify({folio:REF,gclid:touch.g||'',gbraid:touch.gb||'',wbraid:touch.wb||'',ts:new Date().toISOString()});
+  fetch(window.KALA_GCLID_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body});
+  localStorage.setItem(key,'1');
+}catch(e){}}
 const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t+'\n\nFolio: '+REF)}`;
 const mail=(sub,body)=>`mailto:${MAIL}?subject=${encodeURIComponent(sub+' ['+REF+']')}&body=${encodeURIComponent(body+'\n\nFolio: '+REF)}`;
 
@@ -439,6 +449,7 @@ $('f').addEventListener('submit',e=>{
 });
 function track(ev){
   const p={ref:REF,source:touch.s,campaign:touch.c,ad:touch.a};
+  sendClick();
   try{window.dataLayer&&dataLayer.push({event:ev,...p})}catch(e){}
   try{window.gtag&&gtag('event',ev,p)}catch(e){}
   try{if(window.gtag&&!sessionStorage.getItem('kala_aw_conv')){sessionStorage.setItem('kala_aw_conv','1');gtag('event','conversion',{send_to:'AW-18646892480/A3dfCP_8gtEdEMD_w7tF',value:1.0,currency:'MXN',transaction_id:REF})}}catch(e){}
