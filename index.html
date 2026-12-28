@@ -240,21 +240,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <div id="cotiza">
 <form id="f" novalidate>
 <h3>Quiero mi propuesta</h3>
-<p class="s">Respuesta por WhatsApp en horario laboral.</p>
+<p class="s">Déjanos tu WhatsApp y te escribimos nosotros.</p>
 <label for="f_nombre">Nombre</label>
 <input id="f_nombre" autocomplete="name" required>
-<label for="f_empresa">Empresa o institución</label>
-<input id="f_empresa" autocomplete="organization">
+<label for="f_tel">WhatsApp (10 dígitos)</label>
+<input id="f_tel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="33 1234 5678" maxlength="16" required>
+<div id="f_err" role="alert" style="display:none;color:#b3261e;font-size:13px;margin-top:6px">Escribe tu WhatsApp a 10 dígitos para poder contactarte.</div>
+<input id="f_sitio" name="sitio" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <div class="row2">
-<div><label for="f_ciudad">Ciudad</label><input id="f_ciudad" autocomplete="address-level2"></div>
-<div><label for="f_cuando">¿Para cuándo?</label><select id="f_cuando"><option>Enero 2027</option><option>Febrero o marzo</option><option>Solo estoy cotizando</option></select></div>
-</div>
-<div class="row2">
-<div><label for="f_tipo">Tipo de espacio</label><select id="f_tipo"><option>Oficina</option><option>Escuela o universidad</option><option>Restaurante u hotel</option><option>Terraza o exterior</option><option>Otro</option></select></div>
+<div><label for="f_tipo">¿Qué vas a equipar?</label><select id="f_tipo"><option>Oficina</option><option>Escuela o universidad</option><option>Restaurante u hotel</option><option>Terraza o exterior</option><option>Otro</option></select></div>
 <div><label for="f_puestos">Puestos o lugares</label><select id="f_puestos"><option>1 a 10</option><option>11 a 30</option><option>31 a 100</option><option>Más de 100</option></select></div>
 </div>
-<button class="pill wa" type="submit">Recibir mi propuesta por WhatsApp</button>
-<div id="done" role="status"><strong>¡Listo! Toca el botón para enviarlo.</strong><p class="fine" style="margin-top:4px">Se abre WhatsApp con tus datos ya escritos.</p><a class="pill wa" id="waSend" href="https://wa.me/523346535807" style="width:100%">Abrir WhatsApp</a></div>
+<label for="f_cuando">¿Cuándo haces la inversión?</label>
+<select id="f_cuando"><option>Este mes</option><option>En enero</option><option>Solo estoy cotizando</option></select>
+<button class="pill wa" type="submit">Quiero que me contacten</button>
+<p class="fine" style="margin-top:8px">Al enviar aceptas nuestro <a href="/aviso-de-privacidad" style="text-decoration:underline">aviso de privacidad</a>.</p>
+<div id="done" role="status"><strong>¡Listo! Ya tenemos tus datos.</strong><p class="fine" style="margin-top:4px">Te escribimos por WhatsApp a ese número. Si prefieres no esperar, escríbenos tú ahora.</p><a class="pill wa" id="waSend" href="https://wa.me/523346535807" style="width:100%">Escribir ahora por WhatsApp</a></div>
 <div class="alt">Prefieres correo: <a id="mailLink" href="mailto:scarrillo@kalagroup.com.mx">scarrillo@kalagroup.com.mx</a></div>
 </form>
 </div>
@@ -373,7 +374,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <footer><div class="wrap">
 <!--SOL--><div style="flex-basis:100%"><strong style="color:var(--ink)">Soluciones</strong><div class="sol"><a href="/muebles-de-oficina">Muebles de oficina</a><a href="/estaciones-de-trabajo">Estaciones de trabajo</a><a href="/sillas-de-oficina">Sillas de oficina</a><a href="/mesas-de-juntas">Mesas de juntas</a><a href="/mobiliario-escolar">Mobiliario escolar</a><a href="/pupitres-escolares">Pupitres y sillas con paleta</a></div></div><!--/SOL-->
 <div><strong style="color:var(--ink)">KALÁ Group</strong><br>Mobiliario de oficina, escolar y para restaurantes. Fabricamos en Zapopan, Guadalajara, y enviamos a todo México.<br>Puerto Chamela 600A, Col. Miramar, Zapopan, Jalisco, C.P. 45060<br><a href="https://kalagroup.com.mx/">kalagroup.com.mx</a></div>
-<div>WhatsApp 33 4653 5807<br>scarrillo@kalagroup.com.mx</div>
+<div>WhatsApp 33 4653 5807<br>scarrillo@kalagroup.com.mx<br><a href="/aviso-de-privacidad">Aviso de privacidad</a></div>
 <div style="max-width:440px">Precios publicados en mobiliario seleccionado, en pesos más IVA, sujetos a disponibilidad. Pedidos confirmados en diciembre se entregan a partir de enero de 2027. <span id="refFoot"></span></div>
 </div></footer>
 
@@ -489,15 +490,22 @@ const end=new Date(2026,11,31,23,59,59);
 function tick(){const ms=Math.max(0,end-new Date());$('cdD').textContent=Math.floor(ms/864e5);$('cdH').textContent=Math.floor(ms/36e5)%24;$('cdM').textContent=Math.floor(ms/6e4)%60}
 tick();setInterval(tick,30000);
 
+window.KALA_LEAD_URL=window.KALA_LEAD_URL||'https://script.google.com/macros/s/AKfycbx_88Li2dE8ybqrjvpDoy4z9qravNvBhfufohWJ7tw-1jlheU8d4rkVsy2YSebBrh2v/exec';
 $('f').addEventListener('submit',e=>{
   e.preventDefault();
   const n=$('f_nombre').value.trim();
   if(!n){$('f_nombre').focus();return}
-  const txt=`Hola KALÁ, quiero mi propuesta.\nNombre: ${n}\nEmpresa: ${$('f_empresa').value.trim()||'-'}\nCiudad: ${$('f_ciudad').value.trim()||'-'}\nPara cuándo: ${$('f_cuando').value}\nEspacio: ${$('f_tipo').value}\nPuestos: ${$('f_puestos').value}`;
-  $('waSend').href=wa(txt);$('done').style.display='block';$('waSend').focus();
+  let tel=$('f_tel').value.replace(/\D/g,'');
+  if(tel.length===13&&tel.startsWith('521'))tel=tel.slice(3);else if(tel.length===12&&tel.startsWith('52'))tel=tel.slice(2);
+  if(!/^[2-9]\d{9}$/.test(tel)){$('f_err').style.display='block';$('f_tel').focus();return}
+  $('f_err').style.display='none';
+  /* 28-dic: el lead se registra en respond.io al enviar, aunque el cliente nunca abra WhatsApp */
+  try{fetch(window.KALA_LEAD_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({origen:'formulario_web',nombre:n,telefono:tel,busca:$('f_tipo').value+' · inversión: '+$('f_cuando').value,cantidad:$('f_puestos').value,pagina:location.pathname,campana:REF,sitio:$('f_sitio').value})})}catch(err){}
+  const txt=`Hola KALÁ, quiero mi propuesta.\nNombre: ${n}\nEspacio: ${$('f_tipo').value}\nPuestos: ${$('f_puestos').value}\nInversión: ${$('f_cuando').value}`;
+  $('waSend').href=wa(txt);$('done').style.display='block';
   $('mailLink').href=mail(`Cotización ${$('f_tipo').value} KALÁ`,txt);
+  e.target.querySelector('button[type=submit]').disabled=true;
   track('generate_lead');
-  setTimeout(()=>{location.href=$('waSend').href},350);   // 27-dic: abre WhatsApp directo para no perder al lead; el botón queda de respaldo
 });
 function track(ev){
   const p={ref:REF,source:touch.s,campaign:touch.c,ad:touch.a};
