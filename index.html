@@ -188,6 +188,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .hero form label{margin:10px 0 4px}
 .hero form .pill{margin-top:16px}
 @media(max-width:900px){.herogrid{grid-template-columns:minmax(0,1fr);gap:26px;text-align:center}.herogrid .sub{margin:16px auto 20px}.herogrid .btns{justify-content:center}.hero form{text-align:start}.hero{padding-top:36px}}
+/* páginas por búsqueda */
+.seo{max-width:860px;text-align:start}
+.seo h2{margin-bottom:14px}
+.seo h3{margin:28px 0 8px}
+.seo p,.seo li{color:var(--mute);font-size:16px}
+.seo p{margin-top:10px}
+.seo ul{margin:10px 0 0;padding-left:20px}
+.seo table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+.seo th,.seo td{text-align:start;padding:12px 10px;border-bottom:1px solid var(--line)}
+.seo th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.seo td:last-child,.seo th:last-child{text-align:end;white-space:nowrap;font-weight:600;color:var(--ink)}
+.sol{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}
+.sol a{color:var(--ink);font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--lime);text-decoration-thickness:2px}
 </style>
 <!-- Google tag (gtag.js) - Google Ads AW-18646892480 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18646892480"></script>
@@ -358,6 +371,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </section>
 
 <footer><div class="wrap">
+<!--SOL--><div style="flex-basis:100%"><strong style="color:var(--ink)">Soluciones</strong><div class="sol"><a href="/muebles-de-oficina">Muebles de oficina</a><a href="/estaciones-de-trabajo">Estaciones de trabajo</a><a href="/sillas-de-oficina">Sillas de oficina</a><a href="/mesas-de-juntas">Mesas de juntas</a><a href="/mobiliario-escolar">Mobiliario escolar</a><a href="/pupitres-escolares">Pupitres y sillas con paleta</a></div></div><!--/SOL-->
 <div><strong style="color:var(--ink)">KALÁ Group</strong><br>Mobiliario de oficina, escolar y para restaurantes. Fabricamos en Zapopan, Guadalajara, y enviamos a todo México.<br>Puerto Chamela 600A, Col. Miramar, Zapopan, Jalisco, C.P. 45060<br><a href="https://kalagroup.com.mx/">kalagroup.com.mx</a></div>
 <div>WhatsApp 33 4653 5807<br>scarrillo@kalagroup.com.mx</div>
 <div style="max-width:440px">Precios publicados en mobiliario seleccionado, en pesos más IVA, sujetos a disponibilidad. Pedidos confirmados en diciembre se entregan a partir de enero de 2027. <span id="refFoot"></span></div>
@@ -449,9 +463,11 @@ function calc(){
   $('r_cta').href=wa(`Hola KALÁ, quiero la cotización exacta de mi ${V.space}.\n${n} ${c.unit}`+(lines.length?`\n- ${lines.join('\n- ')}`:'')+(c.per?`\nEstimado de la calculadora: ${fmt(tot)} + IVA`:''));
 }
 function show(){
-  const k=(location.hash||'').slice(1)||q.get('v')||'';
+  const PG=window.KALA_PAGE||null;   // páginas por búsqueda (build_pages.py)
+  const k=(location.hash||'').slice(1)||q.get('v')||(PG&&PG.v)||'';
   const key=P[k]?k:'oficina';V=P[key];
   $('eyebrow').textContent=V.eb;$('h1').innerHTML=V.h;$('sub').textContent=V.s;$('heroCta').textContent=V.cta;
+  if(PG&&!location.hash&&!q.get('v')){$('eyebrow').textContent=PG.eb;$('h1').innerHTML=PG.h;$('sub').textContent=PG.s}
   $('heroImg').src=IMG+V.img;$('heroImg').alt=V.alt;
   $('painT').textContent=V.painT;
   $('pains').innerHTML=V.pains.map(p=>`<div class="pain"><s>${p[0]}</s><h3>${p[1]}</h3><p>${p[2]}</p></div>`).join('');
