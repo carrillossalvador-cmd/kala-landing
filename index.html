@@ -178,6 +178,16 @@ summary{font-weight:500}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline-color:var(--ink)}
 .forest a:focus-visible,.res a:focus-visible,.nav a:focus-visible{outline-color:var(--lime)}
 .float{box-shadow:0 12px 30px -10px rgba(0,0,0,.5);border:1px solid rgba(0,0,0,.12)}
+/* 27-dic: formulario arriba, junto al titular */
+.herogrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;text-align:start}
+.herogrid h1{font-size:clamp(32px,4.3vw,54px)}
+.herogrid .sub{margin:18px 0 24px}
+.herogrid .btns{justify-content:flex-start}
+.hero form{border:1px solid var(--line);border-top:4px solid var(--lime);padding:24px 24px 20px;box-shadow:0 24px 60px -40px rgba(0,0,0,.4)}
+.hero form h3{font-size:24px}
+.hero form label{margin:10px 0 4px}
+.hero form .pill{margin-top:16px}
+@media(max-width:900px){.herogrid{grid-template-columns:minmax(0,1fr);gap:26px;text-align:center}.herogrid .sub{margin:16px auto 20px}.herogrid .btns{justify-content:center}.hero form{text-align:start}.hero{padding-top:36px}}
 </style>
 <!-- Google tag (gtag.js) - Google Ads AW-18646892480 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18646892480"></script>
@@ -203,7 +213,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </header>
 
 <section class="hero c" id="inicio">
-<div class="wrap">
+<div class="wrap herogrid">
+<div class="herotxt">
 <p class="eyebrow" id="eyebrow">Estrena 2027 en KALÁ</p>
 <h1 id="h1">Tu equipo regresa de vacaciones<br><b>a una oficina nueva.</b></h1>
 <p class="sub" id="sub">Tú eliges en diciembre. Nosotros medimos, fabricamos en 20 días hábiles e instalamos. Un solo responsable, fecha por escrito.</p>
@@ -212,6 +223,28 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <a class="pill" href="#calcula" id="calcBtn">Calcular cuánto cuesta</a>
 </div>
 <p class="micro">Propuesta con distribución, precio y fecha, sin costo.</p>
+</div>
+<div id="cotiza">
+<form id="f" novalidate>
+<h3>Quiero mi propuesta</h3>
+<p class="s">Respuesta por WhatsApp en horario laboral.</p>
+<label for="f_nombre">Nombre</label>
+<input id="f_nombre" autocomplete="name" required>
+<label for="f_empresa">Empresa o institución</label>
+<input id="f_empresa" autocomplete="organization">
+<div class="row2">
+<div><label for="f_ciudad">Ciudad</label><input id="f_ciudad" autocomplete="address-level2"></div>
+<div><label for="f_cuando">¿Para cuándo?</label><select id="f_cuando"><option>Enero 2027</option><option>Febrero o marzo</option><option>Solo estoy cotizando</option></select></div>
+</div>
+<div class="row2">
+<div><label for="f_tipo">Tipo de espacio</label><select id="f_tipo"><option>Oficina</option><option>Escuela o universidad</option><option>Restaurante u hotel</option><option>Terraza o exterior</option><option>Otro</option></select></div>
+<div><label for="f_puestos">Puestos o lugares</label><select id="f_puestos"><option>1 a 10</option><option>11 a 30</option><option>31 a 100</option><option>Más de 100</option></select></div>
+</div>
+<button class="pill wa" type="submit">Recibir mi propuesta por WhatsApp</button>
+<div id="done" role="status"><strong>¡Listo! Toca el botón para enviarlo.</strong><p class="fine" style="margin-top:4px">Se abre WhatsApp con tus datos ya escritos.</p><a class="pill wa" id="waSend" href="https://wa.me/523346535807" style="width:100%">Abrir WhatsApp</a></div>
+<div class="alt">Prefieres correo: <a id="mailLink" href="mailto:scarrillo@kalagroup.com.mx">scarrillo@kalagroup.com.mx</a></div>
+</form>
+</div>
 </div>
 <div class="heroimg"><img id="heroImg" src="img/hero-oficina.jpg" alt="Oficina abierta equipada por KALÁ"></div>
 <div class="tile">
@@ -304,37 +337,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </div>
 </div>
 </section>
-
-<section class="blk gray" id="cotiza">
-<div class="wrap quote">
-<div>
-<p class="eyebrow">Cotiza sin costo</p>
-<h2>Recibe tu propuesta con distribución, precio y fecha.</h2>
-<p class="lead" style="margin-left:0">Déjanos cuatro datos y un asesor te escribe por WhatsApp. Si prefieres, mándanos correo.</p>
-<div class="pic" style="margin-top:28px"><img id="formImg" src="img/hero-ac30.jpg" alt="Silla ejecutiva AC-30 GV de KALÁ" loading="lazy"></div>
-</div>
-<form id="f" novalidate>
-<h3>Quiero mi propuesta</h3>
-<p class="s">Respuesta por WhatsApp en horario laboral.</p>
-<label for="f_nombre">Nombre</label>
-<input id="f_nombre" autocomplete="name" required>
-<label for="f_empresa">Empresa o institución</label>
-<input id="f_empresa" autocomplete="organization">
-<div class="row2">
-<div><label for="f_ciudad">Ciudad</label><input id="f_ciudad" autocomplete="address-level2"></div>
-<div><label for="f_cuando">¿Para cuándo?</label><select id="f_cuando"><option>Enero 2027</option><option>Febrero o marzo</option><option>Solo estoy cotizando</option></select></div>
-</div>
-<div class="row2">
-<div><label for="f_tipo">Tipo de espacio</label><select id="f_tipo"><option>Oficina</option><option>Escuela o universidad</option><option>Restaurante u hotel</option><option>Terraza o exterior</option><option>Otro</option></select></div>
-<div><label for="f_puestos">Puestos o lugares</label><select id="f_puestos"><option>1 a 10</option><option>11 a 30</option><option>31 a 100</option><option>Más de 100</option></select></div>
-</div>
-<button class="pill wa" type="submit">Enviar por WhatsApp</button>
-<div id="done" role="status"><strong>¡Listo! Toca el botón para enviarlo.</strong><p class="fine" style="margin-top:4px">Se abre WhatsApp con tus datos ya escritos.</p><a class="pill wa" id="waSend" href="https://wa.me/523346535807" style="width:100%">Abrir WhatsApp</a></div>
-<div class="alt">Prefieres correo: <a id="mailLink" href="mailto:scarrillo@kalagroup.com.mx">scarrillo@kalagroup.com.mx</a></div>
-</form>
-</div>
-</section>
-
 <section class="blk">
 <div class="wrap" style="max-width:820px">
 <h2 class="c">Preguntas frecuentes.</h2>
@@ -479,6 +481,7 @@ $('f').addEventListener('submit',e=>{
   $('waSend').href=wa(txt);$('done').style.display='block';$('waSend').focus();
   $('mailLink').href=mail(`Cotización ${$('f_tipo').value} KALÁ`,txt);
   track('generate_lead');
+  setTimeout(()=>{location.href=$('waSend').href},350);   // 27-dic: abre WhatsApp directo para no perder al lead; el botón queda de respaldo
 });
 function track(ev){
   const p={ref:REF,source:touch.s,campaign:touch.c,ad:touch.a};
