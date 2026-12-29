@@ -246,7 +246,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <label for="f_tel">WhatsApp (10 dígitos)</label>
 <input id="f_tel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="33 1234 5678" maxlength="16" required>
 <div id="f_err" role="alert" style="display:none;color:#b3261e;font-size:13px;margin-top:6px">Escribe tu WhatsApp a 10 dígitos para poder contactarte.</div>
-<input id="f_sitio" name="sitio" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <div class="row2">
 <div><label for="f_tipo">¿Qué vas a equipar?</label><select id="f_tipo"><option>Oficina</option><option>Escuela o universidad</option><option>Restaurante u hotel</option><option>Terraza o exterior</option><option>Otro</option></select></div>
 <div><label for="f_puestos">Puestos o lugares</label><select id="f_puestos"><option>1 a 10</option><option>11 a 30</option><option>31 a 100</option><option>Más de 100</option></select></div>
@@ -500,7 +499,7 @@ $('f').addEventListener('submit',e=>{
   if(!/^[2-9]\d{9}$/.test(tel)){$('f_err').style.display='block';$('f_tel').focus();return}
   $('f_err').style.display='none';
   /* 28-dic: el lead se registra en respond.io al enviar, aunque el cliente nunca abra WhatsApp */
-  try{fetch(window.KALA_LEAD_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({origen:'formulario_web',nombre:n,telefono:tel,busca:$('f_tipo').value+' · inversión: '+$('f_cuando').value,cantidad:$('f_puestos').value,pagina:location.pathname,campana:REF,sitio:$('f_sitio').value})})}catch(err){}
+  try{fetch(window.KALA_LEAD_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify({origen:'formulario_web',nombre:n,telefono:tel,busca:$('f_tipo').value+' · inversión: '+$('f_cuando').value,cantidad:$('f_puestos').value,pagina:location.pathname,campana:REF,sitio:''})})}catch(err){}
   const txt=`Hola KALÁ, quiero mi propuesta.\nNombre: ${n}\nEspacio: ${$('f_tipo').value}\nPuestos: ${$('f_puestos').value}\nInversión: ${$('f_cuando').value}`;
   $('waSend').href=wa(txt);$('done').style.display='block';
   $('mailLink').href=mail(`Cotización ${$('f_tipo').value} KALÁ`,txt);
