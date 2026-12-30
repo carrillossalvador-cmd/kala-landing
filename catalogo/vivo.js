@@ -1,6 +1,6 @@
 /* KALÁ · Catálogo web interactivo. Escenas a pantalla completa armadas con <linea>/data.json y <linea>/escenas.json */
 (function(){
-var L=document.body.dataset.linea,B='../../',P='../',V='5',WA='https://wa.me/523346535807?text=',NM={oficina:'Oficina',sillas:'Sillas',educacion:'Educación'};
+var L=document.body.dataset.linea,B='../../',P='../',V='6',WA='https://wa.me/523346535807?text=',NM={oficina:'Oficina',sillas:'Sillas',educacion:'Educación'};
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
 function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';'})}
 function m(n){return'$'+Math.round(n).toLocaleString('es-MX')}function wa(t){return WA+encodeURIComponent(t)}
