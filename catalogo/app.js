@@ -3,7 +3,7 @@
 (function(){
 var R=document.getElementById('kala-cat');if(!R||R.dataset.ok)return;R.dataset.ok=1;
 var B=(document.currentScript&&document.currentScript.src||'https://estrena.kalagroup.com.mx/catalogo/app.js').replace(/app\.js.*$/,'');
-var V='6',FIX=R.dataset.linea||'',WA='https://wa.me/523346535807?text=';
+var V='7',FIX=R.dataset.linea||'',WA='https://wa.me/523346535807?text=';
 var LN={oficina:{n:'Oficina',d:'Ocho colecciones, oficinas completas, almacenaje, multicontactos y cubiertas.',f:'KALA-Oficina-2027.pdf'},sillas:{n:'Sillas',d:'Sillas, bancas y salas ordenadas por uso, con las 20 más vendidas.',f:'KALA-Sillas-2027.pdf'},educacion:{n:'Educación',d:'Pupitres, mesas, sillas, lockers, pintarrones y comedor escolar.',f:'KALA-Educacion-2027.pdf'}};
 var D={},cur=null,byId={},nSrch=0;
 function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
