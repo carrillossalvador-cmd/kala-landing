@@ -3,7 +3,7 @@
 (function(){
 var R=document.getElementById('kala-cat');if(!R||R.dataset.ok)return;R.dataset.ok=1;
 var B=(document.currentScript&&document.currentScript.src||'https://estrena.kalagroup.com.mx/catalogo/app.js').replace(/app\.js.*$/,'');
-var V='2',FIX=R.dataset.linea||'',WA='https://wa.me/523346535807?text=';
+var V='3',FIX=R.dataset.linea||'',WA='https://wa.me/523346535807?text=';
 var LN={oficina:{n:'Oficina',d:'Ocho colecciones, oficinas completas, almacenaje, multicontactos y cubiertas.',f:'KALA-Oficina-2027.pdf'},sillas:{n:'Sillas',d:'Sillas, bancas y salas ordenadas por uso, con las 20 más vendidas.',f:'KALA-Sillas-2027.pdf'},educacion:{n:'Educación',d:'Pupitres, mesas, sillas, lockers, pintarrones y comedor escolar.',f:'KALA-Educacion-2027.pdf'}};
 var D={},cur=null,byId={},nSrch=0;
 function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
@@ -62,6 +62,7 @@ function route(){var h=decodeURIComponent(location.hash.slice(1)).split('/'),l=F
  if(!l){if(cur||!X.innerHTML){var w=cur;hub();if(w)R.scrollIntoView()}return}
  get(l).then(function(d){var nw=cur!=l;if(nw)line(d,l);else{var s=X.querySelector('input[type=search]');if(s.value){s.value='';X.querySelector('.all').hidden=false;X.querySelector('.res').hidden=true}}
   if(h[0]=='p'&&d.by[h[1]])return prod(h[1]);var c=h[0]&&document.getElementById('kc-'+h[0]);var t=c||(nw&&!FIX?R:null);if(t){t.scrollIntoView(nw?{behavior:'instant'}:{});if(nw)[350,900].forEach(function(z){setTimeout(function(){if(!tch)t.scrollIntoView({behavior:'instant'})},z)})}}).catch(function(){X.innerHTML=tabs(l)+'<div class="w nada">No pudimos cargar los modelos. Puedes <a href="'+rev(l)+'" style="text-decoration:underline">hojear el catálogo</a> o escribirnos por WhatsApp.</div>'})}
+if(R.classList.contains('kc-full')){var fit=function(){R.style.marginTop='0px';var h=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--k4h'))||0,t=R.getBoundingClientRect().top+scrollY;if(t>h)R.style.marginTop=(h-t)+'px'};fit();addEventListener('resize',fit);addEventListener('load',fit);[300,1000,2500].forEach(function(t){setTimeout(fit,t)})}
 var tch=0;['wheel','touchstart','keydown','pointerdown'].forEach(function(n){addEventListener(n,function(){tch=1},{passive:true})});
 addEventListener('hashchange',function(){tch=0;route()});save();
 var go=0;function start(){if(!go){go=1;route()}}css.onload=css.onerror=start;setTimeout(start,1500);
